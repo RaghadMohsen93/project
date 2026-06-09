@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R-Store - Hardware & Software Products</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" data-page="home">
+                    <div class="logo-img">
+                        <img src="/images/logo.png" style="width: 100px;" alt="">
+                    </div>
+                    <span style="color: #9aa1b4;">R-<span style="color: #21b8d1;">Store</span></span>
+                </div>
+
+                <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+
+                <nav>
+                    <ul>
+                        <li><a class="nav-link active" data-page="home">Home</a></li>
+                        <li><a class="nav-link" data-page="categories">Categories</a></li>
+                        <li><a class="nav-link" data-page="products">Products</a></li>
+                        <li><a class="nav-link" data-page="about">About</a></li>
+                        <li><a class="nav-link" data-page="contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="theme-toggle" aria-label="Toggle theme">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <button class="cart-btn" aria-label="Shopping cart" data-page="cart">
+                        🛒
+                        <span class="cart-badge">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Welcome to R-Store</h1>
+                        <p>Your one-stop destination for premium hardware and software products</p>
+                        <button class="btn" data-page="products">Shop Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <div class="container">
+                    <h2 class="section-title">Vision & Mission</h2>
+                    <div class="grid">
+                        <div class="card">
+                            <h3>Our Vision</h3>
+                            <p>We aim to be the go-to online store for all your hardware and software needs in the region.</p>
+                        </div>
+                        <div class="card">
+                            <h3>Our Mission</h3>
+                            <p>To offer high-quality products and a seamless shopping experience through a simple and user-friendly interface.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <div class="container">
+                    <h2 class="section-title">Featured Categories</h2>
+                    <div class="grid">
+                        <div class="card">
+                            <h3>Personal Computers</h3>
+                            <p>High-performance desktops and laptops for work, gaming, and creativity.</p>
+                            <button class="btn" style="margin-top: 1rem;" data-page="products" data-category="computers">Explore</button>
+                        </div>
+                        <div class="card">
+                            <h3>Smart Phones</h3>
+                            <p>Latest smartphones with cutting-edge features and innovative technology.</p>
+                            <button class="btn" style="margin-top: 1rem;" data-page="products" data-category="phones">Explore</button>
+                        </div>
+                        <div class="card">
+                            <h3>Software</h3>
+                            <p>Application and system software to power your devices and productivity.</p>
+                            <button class="btn" style="margin-top: 1rem;" data-page="products" data-category="software">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Categories Page -->
+        <div id="categories" class="page">
+            <div class="container">
+                <h1 style="text-align: center; margin: 2rem 0;">Product Categories</h1>
+                <div class="categories-grid">
+                    <div class="category-card" data-page="products" data-category="computers">
+                        <div class="category-image">💻</div>
+                        <div class="category-content">
+                            <h3>Personal Computers</h3>
+                            <p>High-performance desktops, laptops, and workstations for all your computing needs.</p>
+                            <button class="btn">Browse Products</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-page="products" data-category="phones">
+                        <div class="category-image">📱</div>
+                        <div class="category-content">
+                            <h3>Smart Phones</h3>
+                            <p>Latest smartphones with cutting-edge features and innovative technology.</p>
+                            <button class="btn">Browse Products</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-page="products" data-category="accessories">
+                        <div class="category-image">⌨️</div>
+                        <div class="category-content">
+                            <h3>Hardware Accessories</h3>
+                            <p>Keyboards, mice, monitors, and other essential computer accessories.</p>
+                            <button class="btn">Browse Products</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-page="products" data-category="software">
+                        <div class="category-image">💾</div>
+                        <div class="category-content">
+                            <h3>Application Software</h3>
+                            <p>Productivity, creative, and business applications for all platforms.</p>
+                            <button class="btn">Browse Products</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-page="products" data-category="system">
+                        <div class="category-image">🖥️</div>
+                        <div class="category-content">
+                            <h3>System Software</h3>
+                            <p>Operating systems, utilities, and security software to keep your systems running smoothly.</p>
+                            <button class="btn">Browse Products</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Page -->
+        <div id="products" class="page">
+            <div class="container">
+                <div class="products-header">
+                    <h1>Our Products</h1>
+                    <p>Discover our wide range of hardware and software products</p>
+                </div>
+
+                <div class="filters">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search products..." aria-label="Search products">
+                    </div>
+                    <div class="category-filter">
+                        <select id="categoryFilter" aria-label="Filter by category">
+                            <option value="all">All Categories</option>
+                            <option value="computers">Personal Computers</option>
+                            <option value="phones">Smart Phones</option>
+                            <option value="accessories">Hardware Accessories</option>
+                            <option value="software">Application Software</option>
+                            <option value="system">System Software</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Detail Page -->
+        <div id="product-detail" class="page">
+            <div class="container">
+                <div class="product-detail">
+                    <div class="breadcrumb">
+                        <a data-page="products">Products</a> &gt; <span id="productName">Product Details</span>
+                    </div>
+
+                    <div class="product-layout">
+                        <div class="product-image-large" id="productImage">
+                            <!-- Product image will be inserted here -->
+                        </div>
+
+                        <div class="product-info">
+                            <h1 id="productTitle">Product Name</h1>
+                            <div class="product-price-large" id="productPrice">$0.00</div>
+                            
+                            <div class="product-description" id="productDescription">
+                                Product description will be loaded here.
+                            </div>
+
+                            <div class="product-specs-list">
+                                <h3>Specifications</h3>
+                                <ul class="specs-list" id="productSpecs">
+                                    <!-- Specifications will be inserted here -->
+                                </ul>
+                            </div>
+
+                            <div class="product-actions">
+                                <button class="btn" id="addToCartBtn">Add to Cart</button>
+                                <button class="btn btn-outline" id="addToWishlistBtn">Save for Later</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="related-products">
+                        <h2>Related Products</h2>
+                        <div class="related-grid" id="relatedProducts">
+                            <!-- Related products will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cart Page -->
+        <div id="cart" class="page">
+            <div class="container">
+                <div class="cart-page">
+                    <div class="cart-header">
+                        <h1>Your Shopping Cart</h1>
+                        <p>Review your items and proceed to checkout</p>
+                    </div>
+
+                    <div class="cart-layout">
+                        <div class="cart-items" id="cartItems">
+                            <!-- Cart items will be dynamically inserted here -->
+                        </div>
+
+                        <div class="cart-summary">
+                            <h2 style="margin-bottom: 1.5rem;">Order Summary</h2>
+                            
+                            <div class="summary-row">
+                                <span>Subtotal:</span>
+                                <span id="subtotal">$0.00</span>
+                            </div>
+                            
+                            <div class="summary-row">
+                                <span>Tax (15%):</span>
+                                <span id="tax">$0.00</span>
+                            </div>
+
+                            <div class="shipping-options">
+                                <h3 style="margin-bottom: 1rem;">Shipping</h3>
+                                <div class="shipping-option">
+                                    <input type="radio" id="standard" name="shipping" value="4.99" checked>
+                                    <label for="standard">Standard Shipping: $4.99</label>
+                                </div>
+                                <div class="shipping-option">
+                                    <input type="radio" id="express" name="shipping" value="9.99">
+                                    <label for="express">Express Shipping: $9.99</label>
+                                </div>
+                                <div class="shipping-option">
+                                    <input type="radio" id="free" name="shipping" value="0">
+                                    <label for="free">Free Shipping (over $50): $0.00</label>
+                                </div>
+                            </div>
+
+                            <div class="summary-row summary-total">
+                                <span>Total:</span>
+                                <span id="total">$0.00</span>
+                            </div>
+
+                            <div style="text-align: center;">
+                                    <button style="margin-bottom: 20px;" class="btn" id="checkoutBtn">Proceed to Checkout</button>
+                                    <button class="btn btn-outline" data-page="products">Continue Shopping</button>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+            <section class="about-hero">
+                <div class="container">
+                    <h1>About R-Store</h1>
+                    <p>Learn more about our mission, values, and the developer behind this project</p>
+                </div>
+            </section>
+
+            <div class="container">
+                <div class="about-content">
+                    <section class="about-section">
+                        <h2>Our Story</h2>
+                        <p>R-Store was founded in 2025 as a graduation project to demonstrate modern web development practices in creating an e-commerce platform. Our mission is to provide customers with high-quality hardware and software products while offering an exceptional online shopping experience.</p>
+                        <p>We believe that technology should be accessible to everyone, and we're committed to making the latest innovations available at competitive prices with outstanding customer service.</p>
+                    </section>
+
+                    <section class="about-section">
+                        <h2>Our Values</h2>
+                        <div class="values-grid">
+                            <div class="value-card">
+                                <div class="value-icon">💡</div>
+                                <h3>Innovation</h3>
+                                <p>We stay at the forefront of technology trends to bring you the latest and most innovative products.</p>
+                            </div>
+                            <div class="value-card">
+                                <div class="value-icon">🤝</div>
+                                <h3>Customer First</h3>
+                                <p>Our customers are at the heart of everything we do. We're committed to exceeding your expectations.</p>
+                            </div>
+                            <div class="value-card">
+                                <div class="value-icon">🛡️</div>
+                                <h3>Quality Assurance</h3>
+                                <p>Every product in our catalog undergoes rigorous quality checks to ensure reliability and performance.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="about-section">
+                        <h2>About the Developer</h2>
+                        <div class="developer-profile">
+                            <div class="developer-avatar">👨‍💻</div>
+                            <div class="developer-info">
+                                <h3>Raghad Balawalh</h3>
+                                <p>Full Stack Developer & Web Development Student</p>
+                                <p>This project was developed by Raghad Balawalh , a third-year university student, as part of the TT284 coursework. It showcases web technologies including HTML, CSS, and JavaScript.</p>
+                                
+                                <div class="developer-skills">
+                                    <span class="skill-tag">HTML5</span>
+                                    <span class="skill-tag">CSS3</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">Responsive Design</span>
+                                    <span class="skill-tag">UI/UX</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="about-section">
+                        <h2>Project Information</h2>
+                        <p>This website was developed as part of a graduation project to demonstrate proficiency in:</p>
+                        <ul style="list-style-position: inside; margin-top: 1rem;">
+                            <li>Semantic HTML5 markup</li>
+                            <li>Advanced CSS3 including Grid and Flexbox</li>
+                            <li>Vanilla JavaScript ES6+ features</li>
+                            <li>Responsive web design principles</li>
+                            <li>Web accessibility standards</li>
+                            <li>LocalStorage for data persistence</li>
+                            <li>Performance optimization techniques</li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <section class="contact-hero">
+                <div class="container">
+                    <h1>Contact Us</h1>
+                    <p>Get in touch with our team - we're here to help!</p>
+                </div>
+            </section>
+
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-layout">
+                        <div class="contact-info">
+                            <h2>Get in Touch</h2>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">📧</div>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p>23423131KSA@aou.edu.sa</p>
+                                    <p>support@R-Store.com</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">📞</div>
+                                <div>
+                                    <h3>Phone</h3>
+                                    <p>Sales: +966558995110 </p>
+                                    <p>Support: +966558995110 </p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">📍</div>
+                                <div>
+                                    <h3>Address</h3>
+                                    <p>P.O. Box 21473, Jeddah 12015, Nahdat Ash Sharq, As Salamah, Jeddah, Saudi Arabia</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">🕒</div>
+                                <div>
+                                    <h3>Business Hours</h3>
+                                    <p>Sunday - Thursday: 9:00 AM - 6:00 PM</p>
+                                    <p>Saturday: 10:00 AM - 4:00 PM</p>
+                                    <p>Friday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-form">
+                            <h2>Send us a Message</h2>
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" name="name" required aria-required="true">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" required aria-required="true">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <select id="subject" name="subject" required aria-required="true">
+                                        <option value="">Select a subject</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="support">Technical Support</option>
+                                        <option value="sales">Sales Question</option>
+                                        <option value="billing">Billing Issue</option>
+                                        <option value="feedback">Feedback</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" required aria-required="true" placeholder="Tell us how we can help you..."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+
+            <div class="map-container">
+                <h2 style="margin-bottom: 1.5rem;">Find Us</h2>
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.557085356078!2d39.1457982!3d21.5923869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3da7ce5e6202b%3A0xa1624967671fb600!2z2KfZhNiq2KfYqNix2KfZhNmG2KfYp9mG2YrYsdmK2Lkg2KfZhNiq2YrZitip!5e0!3m2!1sar!2ssa!4v1700000000000
+"
+                    width="100%"
+                    height="350"
+                    style="border:0; border-radius:10px;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+            </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- 404 Page -->
+        <div id="404" class="page">
+            <div class="container">
+                <div class="error-page">
+                    <div class="error-content">
+                        <div class="error-icon">🔍</div>
+                        <h1>Page Not Found</h1>
+                        <p>Sorry, the page you're looking for doesn't exist. It might have been moved or deleted.</p>
+                        <div style="margin-top: 2rem;">
+                            <button class="btn" data-page="home">Go to Homepage</button>
+                            <button class="btn btn-outline" data-page="products">Browse Products</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h2>                    <span style="color: #21b8d1;">R-</span><span style="color: #9aa1b4;">Store</span></h2>
+                    <p>Your trusted partner for hardware and software solutions since 2025.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a  data-page="home" class="nav-link hover" style="color: var(--text-muted);  text-decoration: none; cursor: pointer;">Home</a></li>
+                        <li><a data-page="products" class="nav-link hover" style="color: var(--text-muted); text-decoration: none; cursor: pointer;">Products</a></li>
+                        <li><a data-page="about" class="nav-link hover" style="color: var(--text-muted); text-decoration: none; cursor: pointer;">About</a></li>
+                        <li><a data-page="contact" class="nav-link hover" style="color: var(--text-muted); text-decoration: none; cursor: pointer;">Contact</a></li>
+                    </ul>
+                        
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: 23423131KSA@aou.edu.sa </p>
+                    <p>Phone: +966558995110 </p>
+                    <p>Address:P.O. Box 21473, Jeddah 12015, Nahdat Ash Sharq, As Salamah, Jeddah, Saudi Arabia </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 R Store. All rights reserved. | Graduation Project</p>
+            </div>
+        </div>
+    </footer>
+    <script src="javascript.js"></script>
+</body>
+</html>
